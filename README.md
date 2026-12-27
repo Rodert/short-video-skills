@@ -11,5 +11,5 @@
 ## 新增 skill 的方式
 
 1. 在根目录新建一个英文小写连字符命名的文件夹。
-2. 文件夹内放该 skill 自己的 `AGENTS.md`（规则入口），有制作流程再加 `SKILL.md`。
+2. 文件夹内放该 skill 自己的 `AGENTS.md`（规则入口）和 `README.md`（一句话回忆 + 文件清单），有制作流程再加 `SKILL.md`；skill 内的每个子目录也都要有自己的 `README.md`。
 3. 在本 README 的清单里登记一行，并在根目录 `AGENTS.md` 的「当前包含」里同步一行。
